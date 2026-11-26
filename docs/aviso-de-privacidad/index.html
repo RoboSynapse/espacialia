@@ -15,10 +15,33 @@
 <body>
   <a class="saltar" href="#contenido">Saltar al contenido</a>
 
+  <!-- shortcut: header/footer copied in 6 pages (../ or ../../ prefix); edit all with one search/replace; adopt a generator past ~10 pages -->
   <header class="cabecera oscuro">
     <div class="contenedor">
       <a class="logo" href="../"><img src="../assets/logo/logo-horizontal.svg" alt="ESPACIALIA S.A.S., inicio" width="1350" height="240"></a>
-      <a class="boton boton-borde" href="../">Volver al inicio</a>
+      <nav class="nav" aria-label="Principal">
+        <ul class="nav-lista">
+          <li><a href="../#rutas">Rutas</a></li>
+          <li><a href="../#metodo">Método</a></li>
+          <li><a href="../#empresas">Empresas</a></li>
+          <li><a href="../#comunidad">Comunidad</a></li>
+          <li><a href="../#preguntas">Preguntas</a></li>
+        </ul>
+        <a class="boton boton-borde" href="https://aula.espacialia.com.mx">Acceder al aula</a>
+        <details class="menu">
+          <summary>Menú</summary>
+          <div class="menu-panel">
+            <ul>
+              <li><a href="../#rutas">Rutas</a></li>
+              <li><a href="../#metodo">Método</a></li>
+              <li><a href="../#empresas">Empresas</a></li>
+              <li><a href="../#comunidad">Comunidad</a></li>
+              <li><a href="../#preguntas">Preguntas</a></li>
+            </ul>
+            <a class="boton boton-borde" href="https://aula.espacialia.com.mx">Acceder al aula</a>
+          </div>
+        </details>
+      </nav>
     </div>
   </header>
 
@@ -26,7 +49,7 @@
   <main id="contenido" class="blanco seccion">
     <article class="contenedor lectura">
       <p class="eyebrow">Legal</p>
-      <h1>Aviso de privacidad integral</h1>
+      <h1 class="titulo-seccion">Aviso de privacidad integral</h1>
       <p class="texto-2">Última actualización: <mark class="pendiente">[confirmar fecha]</mark></p>
 
       <h2>1. Responsable</h2>
@@ -37,7 +60,7 @@
       <ul>
         <li>Datos de identificación y contacto: nombre y correo electrónico.</li>
         <li>Si nos escribes en nombre de una organización: organización, cargo, tamaño del equipo y la necesidad que describas.</li>
-        <li>El nivel de curso que te interesa.</li>
+        <li>La ruta y el nivel de curso que te interesan.</li>
       </ul>
       <p>No recabamos datos personales sensibles.</p>
 
@@ -48,7 +71,7 @@
         <li>Enviarte fechas, costos y temario del curso que elijas.</li>
         <li>Preparar y enviar una propuesta de capacitación para tu organización.</li>
       </ul>
-      <p>Y, solo si lo autorizas marcando la casilla «Novedades» del formulario, para esta <strong>finalidad secundaria</strong>:</p>
+      <p>Y, solo si lo autorizas marcando la casilla “Novedades” del formulario, para esta <strong>finalidad secundaria</strong>:</p>
       <ul>
         <li>Enviarte información sobre nuevos cursos, fechas de inicio y promociones.</li>
       </ul>
@@ -85,12 +108,20 @@
     </article>
   </main>
 
-  <!-- shortcut: footer duplicated from ../index.html, move to a static generator if a 3rd page appears -->
   <footer class="pie oscuro">
     <div class="contenedor">
       <div>
         <img src="../assets/logo/logo-horizontal.svg" alt="ESPACIALIA S.A.S." width="1350" height="240">
         <p class="firma">Formación para el futuro geoespacial</p>
+      </div>
+      <div>
+        <h2>Rutas</h2>
+        <ul>
+          <li><a href="../rutas/postgis/">PostgreSQL y PostGIS</a></li>
+          <li><a href="../rutas/sig-qgis/">SIG profesional con QGIS</a></li>
+          <li><a href="../rutas/python-geoespacial/">Python geoespacial</a></li>
+          <li><a href="../rutas/teledeteccion/">Teledetección</a></li>
+        </ul>
       </div>
       <div>
         <h2>Contacto</h2>
@@ -103,7 +134,7 @@
       <div>
         <h2>Enlaces</h2>
         <ul>
-          <li><a href="./" aria-current="page">Aviso de privacidad</a></li>
+          <li><a href="../aviso-de-privacidad/">Aviso de privacidad</a></li>
           <li><a href="https://aula.espacialia.com.mx">Acceder al aula</a></li>
         </ul>
       </div>

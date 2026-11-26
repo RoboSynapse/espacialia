@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Curso PostgreSQL y PostGIS en línea · ESPACIALIA</title>
-  <meta name="description" content="Curso en línea de bases de datos espaciales con PostgreSQL y PostGIS: tres niveles prácticos de 40 horas para profesionales y equipos técnicos en México.">
+  <title>Cursos en línea de SIG y geomática · ESPACIALIA</title>
+  <meta name="description" content="Rutas de formación en línea en bases de datos espaciales, SIG con QGIS, Python geoespacial y teledetección, con proyectos aplicados y constancia verificable.">
   <link rel="canonical" href="https://espacialia.com.mx/">
   <meta name="theme-color" content="#0A192F">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
@@ -16,7 +16,7 @@
   <meta property="og:locale" content="es_MX">
   <meta property="og:site_name" content="ESPACIALIA">
   <meta property="og:title" content="Explora. Aprende. Transforma. · ESPACIALIA">
-  <meta property="og:description" content="Bases de datos espaciales con PostgreSQL y PostGIS: tres niveles prácticos en línea para profesionales y equipos.">
+  <meta property="og:description" content="Rutas de formación en línea en geomática y SIG: PostGIS, QGIS, Python geoespacial y teledetección.">
   <meta property="og:url" content="https://espacialia.com.mx/">
   <meta property="og:image" content="https://espacialia.com.mx/og.png">
   <meta property="og:image:width" content="1200">
@@ -39,18 +39,33 @@
 <body>
   <a class="saltar" href="#contenido">Saltar al contenido</a>
 
+  <!-- shortcut: header/footer copied in 6 pages (../ or ../../ prefix); edit all with one search/replace; adopt a generator past ~10 pages -->
   <header class="cabecera oscuro">
     <div class="contenedor">
       <a class="logo" href="./"><img src="assets/logo/logo-horizontal.svg" alt="ESPACIALIA S.A.S., inicio" width="1350" height="240"></a>
       <nav class="nav" aria-label="Principal">
-        <ul>
-          <li><a href="#niveles">Niveles</a></li>
+        <ul class="nav-lista">
+          <li><a href="#rutas">Rutas</a></li>
           <li><a href="#metodo">Método</a></li>
           <li><a href="#empresas">Empresas</a></li>
+          <li><a href="#comunidad">Comunidad</a></li>
           <li><a href="#preguntas">Preguntas</a></li>
         </ul>
+        <a class="boton boton-borde" href="https://aula.espacialia.com.mx">Acceder al aula</a>
+        <details class="menu">
+          <summary>Menú</summary>
+          <div class="menu-panel">
+            <ul>
+              <li><a href="#rutas">Rutas</a></li>
+              <li><a href="#metodo">Método</a></li>
+              <li><a href="#empresas">Empresas</a></li>
+              <li><a href="#comunidad">Comunidad</a></li>
+              <li><a href="#preguntas">Preguntas</a></li>
+            </ul>
+            <a class="boton boton-borde" href="https://aula.espacialia.com.mx">Acceder al aula</a>
+          </div>
+        </details>
       </nav>
-      <a class="boton boton-borde" href="https://aula.espacialia.com.mx">Acceder al aula</a>
     </div>
   </header>
 
@@ -58,83 +73,74 @@
     <section class="heroe oscuro seccion" aria-labelledby="titulo-heroe">
       <div class="contenedor">
         <div>
-          <p class="eyebrow">PostgreSQL · PostGIS · Bases de datos espaciales</p>
-          <h1 id="titulo-heroe">Explora. Aprende. Transforma.</h1>
-          <p class="heroe-lema">Aprende a modelar, consultar y analizar datos geográficos con PostgreSQL y PostGIS. Tres niveles prácticos en línea, de lo esencial a lo avanzado.</p>
-          <p class="texto-2">Formamos en geomática, SIG y fotogrametría. Nuestra primera ruta: bases de datos espaciales.</p>
+          <p class="eyebrow">Geomática · SIG · Bases de datos espaciales</p>
+          <h1 id="titulo-heroe"><span>Explora.</span> <span>Aprende.</span> <span>Transforma.</span></h1>
+          <p class="heroe-lema">Rutas de formación en línea para dominar las herramientas geoespaciales que pide tu trabajo: bases de datos espaciales, SIG, Python y teledetección. Con software libre y proyectos aplicados.</p>
           <div class="acciones">
             <a class="boton boton-accion" href="https://tally.so/r/M1Rz5Y?segmento=b2c">Quiero inscribirme</a>
             <a class="enlace-flecha" href="https://tally.so/r/M1Rz5Y?segmento=b2b">¿Eres empresa? Solicita una propuesta</a>
           </div>
         </div>
-        <img class="heroe-iso" src="assets/logo/isotipo.svg" alt="" width="762" height="762">
+        <figure class="mapa esquinas" aria-hidden="true">
+          <img src="assets/mapa-heroe.svg" alt="" width="640" height="560">
+          <span class="mapa-etiqueta etq-buffer">ST_Buffer(geom, 500)</span>
+          <span class="mapa-etiqueta etq-ruta">pgr_dijkstra()</span>
+          <span class="escala"><span>0</span><span>0.5</span><span>1 km</span></span>
+        </figure>
+      </div>
+      <div class="barra-estado" aria-hidden="true">
+        <div class="contenedor">
+          <span><b>SRC</b>EPSG:6372</span>
+          <span><b>X</b>2 800 163 m</span>
+          <span><b>Y</b>829 058 m</span>
+          <span><b>Escala</b>1:25 000</span>
+        </div>
       </div>
     </section>
 
-    <section class="promesas blanco" aria-label="Lo que ofrecemos">
+    <section class="promesas blanco" aria-label="En cifras">
       <ul class="contenedor rejilla">
-        <li><strong>EN LÍNEA</strong>Estudia desde donde estés.</li>
-        <li><strong>SOFTWARE LIBRE</strong>PostgreSQL, PostGIS y QGIS son de código abierto: sin costo de licencias.</li>
-        <li><strong>3 NIVELES · 40 H C/U</strong>Avanza por etapas, de lo esencial a lo avanzado.</li>
-        <li><strong>CONSTANCIA CON QR</strong>Verificable en línea. <mark class="pendiente">[confirmar]</mark></li>
+        <li><span class="cifra">4</span>rutas de formación, una abierta hoy</li>
+        <li><span class="cifra">3</span>niveles por ruta, de lo esencial a lo avanzado</li>
+        <li><span class="cifra">40 h</span>por nivel en la ruta PostGIS</li>
+        <li><span class="cifra"><mark class="pendiente">[confirmar N.º]</mark></span>personas formadas</li>
       </ul>
     </section>
 
-    <section id="niveles" class="claro reticula seccion" aria-labelledby="titulo-niveles">
+    <section id="rutas" class="claro reticula seccion" aria-labelledby="titulo-rutas">
       <div class="contenedor">
         <div class="cabecera-seccion">
-          <p class="eyebrow">01 · Niveles</p>
-          <h2 id="titulo-niveles" class="titulo-seccion">Bases de datos espaciales con PostgreSQL y PostGIS</h2>
-          <p class="texto-2 angosto">Una ruta en tres niveles. Cada uno se apoya en el anterior y termina con un caso aplicado.</p>
+          <p class="eyebrow">01 · Rutas de formación</p>
+          <h2 id="titulo-rutas" class="titulo-seccion">Elige tu ruta y avanza por niveles</h2>
+          <p class="texto-2 angosto">Cada ruta tiene tres niveles. Empieza por el que corresponde a tu experiencia y cierra cada uno con un proyecto aplicado.</p>
         </div>
         <ul class="rejilla">
-          <li class="tarjeta">
-            <p class="dato">Nivel 1 · 40 h</p>
-            <h3>Básico</h3>
-            <ul class="temario">
-              <li>SQL esencial y modelado de tablas espaciales</li>
-              <li>Tipos geometry y geography, SRID (EPSG:4326, EPSG:6372)</li>
-              <li>Carga de datos con ogr2ogr y QGIS</li>
-              <li>Medición y áreas de influencia: ST_Area, ST_Length, ST_Buffer</li>
-            </ul>
-            <dl class="ficha">
-              <dt>Modalidad</dt><dd><mark class="pendiente">[confirmar]</mark></dd>
-              <dt>Inversión</dt><dd><mark class="pendiente">[confirmar]</mark> MXN</dd>
-            </dl>
+          <li class="tarjeta ruta">
+            <div class="ruta-cima"><span class="icono"><img src="assets/iconos/postgis.svg" alt="" width="48" height="48"></span><span class="estado estado-disponible">Disponible</span></div>
+            <h3><a href="rutas/postgis/">Bases de datos espaciales con PostgreSQL y PostGIS</a></h3>
+            <p>Modela, consulta y analiza datos geográficos con SQL espacial, índices y redes.</p>
+            <p class="ruta-pie"><span>3 niveles · 120 h</span><span aria-hidden="true">Ver ruta</span></p>
           </li>
-          <li class="tarjeta">
-            <p class="dato">Nivel 2 · 40 h</p>
-            <h3>Intermedio</h3>
-            <ul class="temario">
-              <li>Relaciones espaciales: ST_Intersects, ST_Contains, ST_DWithin</li>
-              <li>Índices GiST y lectura de planes de consulta</li>
-              <li>Vistas y agregación espacial</li>
-              <li>Edición y publicación desde QGIS</li>
-            </ul>
-            <dl class="ficha">
-              <dt>Modalidad</dt><dd><mark class="pendiente">[confirmar]</mark></dd>
-              <dt>Inversión</dt><dd><mark class="pendiente">[confirmar]</mark> MXN</dd>
-            </dl>
+          <li class="tarjeta ruta">
+            <div class="ruta-cima"><span class="icono"><img src="assets/iconos/sig-qgis.svg" alt="" width="48" height="48"></span><span class="estado">Próximamente</span></div>
+            <h3><a href="rutas/sig-qgis/">SIG profesional con QGIS</a></h3>
+            <p>Edita, analiza y publica cartografía profesional, de la capa al mapa impreso.</p>
+            <p class="ruta-pie"><span>3 niveles · <mark class="pendiente">[confirmar]</mark></span><span aria-hidden="true">Ver ruta</span></p>
           </li>
-          <li class="tarjeta">
-            <p class="dato">Nivel 3 · 40 h</p>
-            <h3>Avanzado</h3>
-            <ul class="temario">
-              <li>Funciones PL/pgSQL y triggers</li>
-              <li>Redes y rutas con pgRouting</li>
-              <li>Datos ráster con PostGIS Raster</li>
-              <li>Rendimiento, roles y permisos</li>
-            </ul>
-            <dl class="ficha">
-              <dt>Modalidad</dt><dd><mark class="pendiente">[confirmar]</mark></dd>
-              <dt>Inversión</dt><dd><mark class="pendiente">[confirmar]</mark> MXN</dd>
-            </dl>
+          <li class="tarjeta ruta">
+            <div class="ruta-cima"><span class="icono"><img src="assets/iconos/python-geoespacial.svg" alt="" width="48" height="48"></span><span class="estado">Próximamente</span></div>
+            <h3><a href="rutas/python-geoespacial/">Python geoespacial</a></h3>
+            <p>Automatiza flujos SIG y analiza datos vectoriales y ráster con GeoPandas y Rasterio.</p>
+            <p class="ruta-pie"><span>3 niveles · <mark class="pendiente">[confirmar]</mark></span><span aria-hidden="true">Ver ruta</span></p>
+          </li>
+          <li class="tarjeta ruta">
+            <div class="ruta-cima"><span class="icono"><img src="assets/iconos/teledeteccion.svg" alt="" width="48" height="48"></span><span class="estado">Próximamente</span></div>
+            <h3><a href="rutas/teledeteccion/">Teledetección</a></h3>
+            <p>Procesa imágenes Sentinel y Landsat, calcula índices y clasifica coberturas del suelo.</p>
+            <p class="ruta-pie"><span>3 niveles · <mark class="pendiente">[confirmar]</mark></span><span aria-hidden="true">Ver ruta</span></p>
           </li>
         </ul>
-        <p class="nota">Temario y duración preliminares. <mark class="pendiente">[confirmar]</mark></p>
-        <div class="acciones">
-          <a class="boton boton-accion" href="https://tally.so/r/M1Rz5Y?segmento=b2c">Quiero inscribirme</a>
-        </div>
+        <p class="nota">Las rutas marcadas como “Próximamente” abrirán en <mark class="pendiente">[confirmar fechas]</mark>. Déjanos tus datos en su página y te avisamos.</p>
       </div>
     </section>
 
@@ -148,7 +154,7 @@
           <li class="tarjeta">
             <span class="paso-num">01</span>
             <h3>Explora</h3>
-            <p class="texto-2">Entiende el porqué antes del cómo: conceptos geodésicos y de bases de datos explicados con claridad.</p>
+            <p class="texto-2">Entiende el porqué antes del cómo: conceptos geodésicos, cartográficos y de datos explicados con claridad.</p>
           </li>
           <li class="tarjeta">
             <span class="paso-num">02</span>
@@ -169,10 +175,36 @@ LIMIT 5;</code></pre>
       </div>
     </section>
 
-    <section class="blanco seccion" aria-labelledby="titulo-principios">
+    <section class="blanco seccion" aria-labelledby="titulo-resultados">
+      <div class="contenedor columnas">
+        <div>
+          <p class="eyebrow">03 · Lo que te llevas</p>
+          <h2 id="titulo-resultados" class="titulo-seccion">Sal con pruebas de lo que sabes hacer</h2>
+          <ul class="temario">
+            <li>Un proyecto aplicado por nivel, listo para tu portafolio profesional.</li>
+            <li>Una constancia digital con código QR que cualquier empleador puede verificar en línea. <mark class="pendiente">[confirmar]</mark></li>
+            <li>Consultas, scripts y datos de práctica que puedes reutilizar en tu trabajo.</li>
+            <li>Acceso a los materiales del aula durante <mark class="pendiente">[confirmar]</mark> meses.</li>
+          </ul>
+        </div>
+        <figure class="constancia" aria-label="Muestra de constancia digital">
+          <img src="assets/logo/logo-horizontal-positivo.svg" alt="ESPACIALIA S.A.S." width="1350" height="240">
+          <span class="ejemplo">Contenido de ejemplo</span>
+          <p class="dato">Constancia de participación</p>
+          <p class="nombre">Nombre del participante</p>
+          <p>Bases de datos espaciales con PostgreSQL y PostGIS. Nivel 1, Básico: 40 horas.</p>
+          <div class="constancia-pie">
+            <p>Emitida el <mark class="pendiente">[confirmar]</mark><br>Folio ESP-0000</p>
+            <img class="qr" src="assets/qr-ejemplo.svg" alt="Código QR de verificación (muestra, no escaneable)" width="29" height="29">
+          </div>
+        </figure>
+      </div>
+    </section>
+
+    <section class="claro seccion" aria-labelledby="titulo-principios">
       <div class="contenedor">
         <div class="cabecera-seccion">
-          <p class="eyebrow">03 · Principios</p>
+          <p class="eyebrow">04 · Principios</p>
           <h2 id="titulo-principios" class="titulo-seccion">Rigor técnico, claridad de aula</h2>
         </div>
         <ul class="rejilla">
@@ -196,21 +228,108 @@ LIMIT 5;</code></pre>
       </div>
     </section>
 
+    <section class="oscuro seccion" aria-labelledby="titulo-aula">
+      <div class="contenedor">
+        <div class="cabecera-seccion">
+          <p class="eyebrow">05 · Aula virtual</p>
+          <h2 id="titulo-aula" class="titulo-seccion">Una plataforma pensada para trabajar con mapas y código</h2>
+          <p class="texto-2 angosto">Tus cursos viven en aula.espacialia.com.mx, sobre Moodle: lecciones por módulo, ejercicios con datos reales y seguimiento de tu avance.</p>
+        </div>
+        <ul class="rejilla">
+          <li>
+            <h3>Lecciones por módulo</h3>
+            <p class="texto-2">Video, lectura y práctica guiada en bloques cortos. <mark class="pendiente">[confirmar]</mark></p>
+          </li>
+          <li>
+            <h3>Avance visible</h3>
+            <p class="texto-2">Ves qué completaste y qué sigue en cada nivel.</p>
+          </li>
+          <li>
+            <h3>Foros y entregas</h3>
+            <p class="texto-2">Resuelve dudas con tu instructor y recibe retroalimentación de tus proyectos. <mark class="pendiente">[confirmar]</mark></p>
+          </li>
+        </ul>
+        <figure class="ventana" role="img" aria-label="Vista de ejemplo del aula virtual: módulos del nivel Básico con su avance y una lección sobre carga de datos.">
+          <div class="ventana-barra"><span>aula.espacialia.com.mx</span><span>Nivel 1 · Básico</span></div>
+          <div class="ventana-cuerpo">
+            <ul class="ventana-modulos claro">
+              <li><span>1. SQL esencial</span><span class="progreso p-100"></span></li>
+              <li><span>2. Geometry y geography</span><span class="progreso p-100"></span></li>
+              <li><span>3. Carga de datos</span><span class="progreso p-60"></span></li>
+              <li><span>4. Medición y buffers</span><span class="progreso"></span></li>
+            </ul>
+            <div class="ventana-leccion blanco">
+              <span class="ejemplo">Contenido de ejemplo</span>
+              <p class="dato">Módulo 3 · Lección 2</p>
+              <p class="ventana-titulo">Carga una capa de municipios con ogr2ogr</p>
+              <p class="texto-2">Importa el archivo a PostGIS, reproyecta a EPSG:6372 y revisa el resultado en QGIS.</p>
+              <pre class="codigo"><code>ogr2ogr -f PostgreSQL PG:"dbname=curso" \
+  municipios.shp -nln municipios \
+  -t_srs EPSG:6372</code></pre>
+            </div>
+          </div>
+        </figure>
+        <div class="acciones">
+          <a class="enlace-flecha" href="https://aula.espacialia.com.mx">Acceder al aula</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="claro seccion" aria-labelledby="titulo-testimonios">
+      <div class="contenedor">
+        <div class="cabecera-seccion">
+          <p class="eyebrow">06 · Testimonios</p>
+          <h2 id="titulo-testimonios" class="titulo-seccion">Lo que dicen quienes ya se formaron</h2>
+          <p class="texto-2 angosto">Solo publicaremos testimonios reales y autorizados por sus autores.</p>
+        </div>
+        <ul class="rejilla">
+          <li>
+            <figure class="tarjeta cita">
+              <span class="ejemplo">Contenido de ejemplo</span>
+              <blockquote><p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer posuere erat a ante venenatis dapibus, posuere velit aliquet.</p></blockquote>
+              <figcaption><span class="avatar" aria-hidden="true">NA</span><div>Nombre Apellido<span>Cargo, organización · Ruta PostGIS</span></div></figcaption>
+            </figure>
+          </li>
+          <li>
+            <figure class="tarjeta cita">
+              <span class="ejemplo">Contenido de ejemplo</span>
+              <blockquote><p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Donec ullamcorper nulla non metus auctor fringilla. Cras mattis consectetur purus sit amet fermentum.</p></blockquote>
+              <figcaption><span class="avatar" aria-hidden="true">NA</span><div>Nombre Apellido<span>Cargo, organización · Ruta PostGIS</span></div></figcaption>
+            </figure>
+          </li>
+          <li>
+            <figure class="tarjeta cita">
+              <span class="ejemplo">Contenido de ejemplo</span>
+              <blockquote><p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Maecenas faucibus mollis interdum. Vestibulum id ligula porta felis euismod semper.</p></blockquote>
+              <figcaption><span class="avatar" aria-hidden="true">NA</span><div>Nombre Apellido<span>Cargo, organización · Programa empresarial</span></div></figcaption>
+            </figure>
+          </li>
+        </ul>
+      </div>
+    </section>
+
     <section id="empresas" class="empresas oscuro seccion" aria-labelledby="titulo-empresas">
       <div class="contenedor">
         <div class="cabecera-seccion">
-          <p class="eyebrow">04 · Para organizaciones</p>
+          <p class="eyebrow">07 · Para organizaciones</p>
           <h2 id="titulo-empresas" class="titulo-seccion">Formación para el futuro geoespacial de tu equipo</h2>
           <p class="texto-2 angosto">Potencia las capacidades técnicas de tu equipo con programas de capacitación a medida, estandarización de flujos SIG y automatización espacial.</p>
         </div>
+        <ul class="etiquetas" aria-label="Sectores con los que trabajamos">
+          <li>Consultoras ambientales</li>
+          <li>Gobierno y municipios</li>
+          <li>Energía</li>
+          <li>Agroindustria</li>
+          <li>Infraestructura y construcción</li>
+        </ul>
         <ul class="rejilla">
           <li class="tarjeta">
             <h3>Programas a medida</h3>
             <p class="texto-2">Ajustamos temario, ritmo y ejemplos a los datos y procesos de tu organización. <mark class="pendiente">[confirmar]</mark></p>
           </li>
           <li class="tarjeta">
-            <h3>Una base común en PostGIS</h3>
-            <p class="texto-2">Tu equipo comparte el mismo modelo de datos, las mismas buenas prácticas y el mismo lenguaje técnico.</p>
+            <h3>Una base técnica común</h3>
+            <p class="texto-2">Tu equipo comparte modelo de datos, buenas prácticas y lenguaje técnico, en PostGIS, QGIS o Python.</p>
           </li>
           <li class="tarjeta">
             <h3>Seguimiento en el aula virtual</h3>
@@ -223,24 +342,60 @@ LIMIT 5;</code></pre>
       </div>
     </section>
 
+    <section id="comunidad" class="blanco seccion" aria-labelledby="titulo-comunidad">
+      <div class="contenedor">
+        <div class="cabecera-seccion">
+          <p class="eyebrow">08 · Comunidad</p>
+          <h2 id="titulo-comunidad" class="titulo-seccion">Pensar espacialmente también se practica</h2>
+          <p class="texto-2 angosto">Webinars y artículos técnicos abiertos para la comunidad geoespacial. <mark class="pendiente">[confirmar frecuencia y canal]</mark></p>
+        </div>
+        <ul class="rejilla">
+          <li>
+            <article class="tarjeta">
+              <span class="ejemplo">Contenido de ejemplo</span>
+              <p class="dato">Webinar · <mark class="pendiente">[confirmar fecha]</mark></p>
+              <h3>De QGIS a PostGIS: migra tu primer proyecto</h3>
+              <p class="texto-2">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aenean lacinia bibendum nulla sed consectetur.</p>
+            </article>
+          </li>
+          <li>
+            <article class="tarjeta">
+              <span class="ejemplo">Contenido de ejemplo</span>
+              <p class="dato">Artículo</p>
+              <h3>Índices GiST: por qué tu consulta espacial tarda</h3>
+              <p class="texto-2">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nullam quis risus eget urna mollis ornare vel eu leo.</p>
+            </article>
+          </li>
+          <li>
+            <article class="tarjeta">
+              <span class="ejemplo">Contenido de ejemplo</span>
+              <p class="dato">Artículo</p>
+              <h3>EPSG:6372, la proyección cónica conforme de Lambert para México</h3>
+              <p class="texto-2">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus sagittis lacus vel augue laoreet rutrum.</p>
+            </article>
+          </li>
+        </ul>
+      </div>
+    </section>
+
     <section id="preguntas" class="claro seccion" aria-labelledby="titulo-preguntas">
       <div class="contenedor">
         <div class="cabecera-seccion">
-          <p class="eyebrow">05 · Preguntas frecuentes</p>
+          <p class="eyebrow">09 · Preguntas frecuentes</p>
           <h2 id="titulo-preguntas" class="titulo-seccion">Resuelve tus dudas</h2>
         </div>
         <div class="preguntas">
           <details>
+            <summary>¿Por qué ruta empiezo?</summary>
+            <div><p>Si trabajas con tablas o bases de datos, empieza por PostGIS. Si haces mapas, por SIG profesional con QGIS. Python geoespacial te sirve para automatizar y Teledetección para trabajar con imágenes satelitales. Hoy está abierta la ruta PostGIS; las demás abrirán en <mark class="pendiente">[confirmar fechas]</mark>.</p></div>
+          </details>
+          <details>
             <summary>¿Necesito experiencia previa?</summary>
-            <div><p>Para el nivel Básico no necesitas experiencia en bases de datos: basta con manejar tu computadora con soltura. Los niveles Intermedio y Avanzado parten de lo visto en el nivel anterior. <mark class="pendiente">[confirmar requisitos]</mark></p></div>
+            <div><p>Para el nivel Básico de cada ruta no necesitas experiencia: basta con manejar tu computadora con soltura. Los niveles Intermedio y Avanzado parten de lo visto en el nivel anterior. <mark class="pendiente">[confirmar requisitos]</mark></p></div>
           </details>
           <details>
             <summary>¿Qué software necesito?</summary>
-            <div><p>PostgreSQL, PostGIS y QGIS son de código abierto y gratuitos. Funcionan en Windows, macOS y Linux.</p></div>
-          </details>
-          <details>
-            <summary>¿Cuál es la modalidad y el costo?</summary>
-            <div><p>Modalidad: <mark class="pendiente">[confirmar]</mark>. Inversión por nivel: <mark class="pendiente">[confirmar]</mark> MXN. IVA y factura CFDI: <mark class="pendiente">[confirmar]</mark>.</p></div>
+            <div><p>Trabajamos con software libre: PostgreSQL, PostGIS, QGIS y Python son gratuitos y funcionan en Windows, macOS y Linux. Cada ruta indica sus requisitos.</p></div>
           </details>
           <details>
             <summary>¿Cómo se verifica mi constancia?</summary>
@@ -255,25 +410,36 @@ LIMIT 5;</code></pre>
     </section>
 
     <section class="oscuro seccion" aria-labelledby="titulo-cierre">
-      <div class="contenedor">
-        <p class="eyebrow">06 · Empieza hoy</p>
-        <h2 id="titulo-cierre" class="titulo-seccion">Tu próximo proyecto geoespacial empieza aquí</h2>
-        <p class="texto-2 angosto">Déjanos tus datos y te contactamos con fechas, costos y temario del nivel que elijas.</p>
-        <div class="acciones">
-          <a class="boton boton-accion" href="https://tally.so/r/M1Rz5Y?segmento=b2c">Quiero inscribirme</a>
-          <a class="boton boton-borde" href="https://tally.so/r/M1Rz5Y?segmento=b2b">Solicitar propuesta para mi equipo</a>
-          <a class="enlace-flecha" href="https://wa.me/52XXXXXXXXXX?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%20los%20cursos%20de%20PostGIS.">Escríbenos por WhatsApp</a>
+      <div class="contenedor columnas">
+        <div>
+          <p class="eyebrow">10 · Empieza hoy</p>
+          <h2 id="titulo-cierre" class="titulo-seccion">Tu próximo proyecto geoespacial empieza aquí</h2>
+          <p class="texto-2 angosto">Déjanos tus datos y te contactamos con fechas, costos y temario de la ruta y el nivel que elijas.</p>
+          <div class="acciones">
+            <a class="boton boton-accion" href="https://tally.so/r/M1Rz5Y?segmento=b2c">Quiero inscribirme</a>
+            <a class="boton boton-borde" href="https://tally.so/r/M1Rz5Y?segmento=b2b">Solicitar propuesta para mi equipo</a>
+            <a class="enlace-flecha" href="https://wa.me/52XXXXXXXXXX?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%20los%20cursos%20de%20ESPACIALIA.">Escríbenos por WhatsApp</a>
+          </div>
         </div>
+        <img class="nube" src="assets/nube.svg" alt="" width="600" height="600">
       </div>
     </section>
   </main>
 
-  <!-- shortcut: footer duplicated in aviso-de-privacidad/index.html, move to a static generator if a 3rd page appears -->
   <footer class="pie oscuro">
     <div class="contenedor">
       <div>
         <img src="assets/logo/logo-horizontal.svg" alt="ESPACIALIA S.A.S." width="1350" height="240">
         <p class="firma">Formación para el futuro geoespacial</p>
+      </div>
+      <div>
+        <h2>Rutas</h2>
+        <ul>
+          <li><a href="rutas/postgis/">PostgreSQL y PostGIS</a></li>
+          <li><a href="rutas/sig-qgis/">SIG profesional con QGIS</a></li>
+          <li><a href="rutas/python-geoespacial/">Python geoespacial</a></li>
+          <li><a href="rutas/teledeteccion/">Teledetección</a></li>
+        </ul>
       </div>
       <div>
         <h2>Contacto</h2>
@@ -293,8 +459,5 @@ LIMIT 5;</code></pre>
       <p class="legal">© 2026 ESPACIALIA S.A.S. <mark class="pendiente">[confirmar razón social y RFC]</mark></p>
     </div>
   </footer>
-
-  <!-- Formulario: enlaces directos a Tally (el campo oculto "segmento" viaja en la URL). El popup de Tally
-       se probó y no movió el foco ni cerró con Escape; reevaluar con el formulario publicado. -->
 </body>
 </html>
